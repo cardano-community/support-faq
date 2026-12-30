@@ -28,7 +28,7 @@ Sumado a esas ventajas, ejecutar un nodo de manera automática significa más re
 
 #### **Billeteras Ligeras**
 
-Ejemplo: Yoroi, ADALite
+Ejemplo: Eternl, Typhon, ADALite
 
 Una billetera ligera utiliza una interfaz que se conecta a un nodo distante para operaciones - por lo tanto, no requiere de las responsabilidades de operar un nodo completo de la blockchain. Están disponibles como plugins/extensiones de exploradores, sitios web o aplicaciones móviles. Las ventajas de usarlas son:
 
