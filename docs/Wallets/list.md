@@ -3,6 +3,10 @@ Well-known and actively maintained wallets supporting the Cardano Blockchain are
 
 Note that in case of issues, usually only queries relating to official wallets can be answered in Cardano groups across telegram/forum. You may need to consult with specific wallet support teams for third party wallets.
 
+!!! Warning "Yoroi / SecondFi is closing"
+
+    Yoroi became SecondFi in 2026, and the wallet is being shut down. If you still have funds in it, follow the [official migration guide](https://kb.secondfi.io/en/article/secondfiyoroi-wallet-migration-faq-1nws9lo/) before it closes. Never share your recovery phrase with anyone who offers to help.
+
 !!! Tip
 
     - Its is important to ensure that you're in sole control of your wallet keys, and that the keys used can be restored via alternate wallet providers if a particular one is non-functional. Hence, put extra attention to `Non-Custodial` and `Compatibility` fields.

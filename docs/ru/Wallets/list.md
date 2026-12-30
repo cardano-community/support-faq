@@ -3,6 +3,10 @@
 
 Обратите внимание, что в случае возникновения проблем, как правило, только на вопросы, касающиеся официальных кошельков, можно ответить в группах Cardano в telegram/форуме. Возможно, вам потребуется проконсультироваться с конкретными группами поддержки кошельков для сторонних кошельков
 
+!!! Warning "Yoroi / SecondFi закрывается"
+
+    В 2026 году Yoroi был переименован в SecondFi, и сейчас этот кошелёк закрывается. Если у вас там ещё есть средства, следуйте [официальному руководству по переносу](https://kb.secondfi.io/en/article/secondfiyoroi-wallet-migration-faq-1nws9lo/) (на английском), пока кошелёк не закрыли. Никогда не сообщайте свою фразу восстановления тем, кто предлагает вам помощь.
+
 !!! Note ""
 
     Важно знать, принадлежат ли вам ключи вашего кошелька (не передаются без вашего ведома), и что используемые ключи могут быть восстановлены в официальных кошельках
@@ -11,13 +15,10 @@
 | ------------- | --------- | ----- | ----------------------- | ----------------------- | ----------------------- | ----------------------- | ----------------------- | ----------------------- | ----------------------- | ----------------------- | ----------------------- | ------------------------------------------------------- | ---------------------------------------------------------------------- |
 | [Eternl]      | Light     | 10    | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | ( :x:,:ballot_box_with_check:,:ballot_box_with_check: ) | :x:                                                                    |
 | [Lace]        | Light     | 10    | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | ( :x:,:ballot_box_with_check:,:x: )                     | [:ballot_box_with_check:](https://github.com/input-output-hk/lace)     |
-| [Yoroi]       | Light     | 10    | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | ( :x:,:ballot_box_with_check:,:ballot_box_with_check: ) | [:ballot_box_with_check:](https://github.com/emurgo/yoroi-frontend)    |
 | [Typhon]      | Light     | 9     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | ( :x:,:ballot_box_with_check:,:ballot_box_with_check: ) | [Partial](https://github.com/StricaHQ)                                 |
 | [ADAlite]     | Light     | 9     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | :x:                     | ( :x:,:x:,:ballot_box_with_check: )                     | [:ballot_box_with_check:](https://github.com/vacuumlabs/adalite)       |
 | [NuFi]        | Light     | 8     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | ( :x:,:ballot_box_with_check:,:ballot_box_with_check: ) | :x:                                                                    |
 | [Daedalus]    | Full      | 8     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | :x:                     | ( :ballot_box_with_check:,:x:,:x: )                     | [:ballot_box_with_check:](https://github.com/input-output-hk/daedalus) |
-| [Nami]        | Light     | 7     | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | :ballot_box_with_check: | :x:                     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | ( :x:,:ballot_box_with_check:,:x: )                     | [:ballot_box_with_check:](https://github.com/Berry-Pool/nami-wallet)   |
-| [Flint]       | Light     | 7     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | ( :x:,:ballot_box_with_check:,:ballot_box_with_check: ) | :x:                                                                    |
 | [Gero]        | Light     | 7     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | :x:                     | ( :x:,:ballot_box_with_check:,:x: )                     | :x:                                                                    |
 | [Coin Wallet] | Light     | 5     | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | :x:                     | :x:                     | :x:                     | :x:                     | :x:                     | :ballot_box_with_check: | ( :ballot_box_with_check:,:x:,:ballot_box_with_check: ) | [:ballot_box_with_check:](https://github.com/CoinSpace/CoinSpace)      |
 | [Medusav1]    | Light     | 4     | :x:                     | :ballot_box_with_check: | :ballot_box_with_check: | :ballot_box_with_check: | :x:                     | :ballot_box_with_check: | :x:                     | :x:                     | :ballot_box_with_check: | ( :x:,:x:,:ballot_box_with_check: )                     | :x:                                                                    |
@@ -26,14 +27,11 @@
 
 [1]: types.md#software-wallets
 [Daedalus]: https://daedaluswallet.io
-[Yoroi]: https://yoroiwallet.com
 [ADAlite]: https://www.adalite.io
 [NuFi]: https://nu.fi
 [Typhon]: https://typhonwallet.io
 [Eternl]: https://eternl.io
-[Flint]: https://flint-wallet.com
 [Medusav1]: https://adawallet.io/
-[Nami]: https://namiwallet.io
 [Atomic]: https://atomicwallet.io/
 [Gero]: https://gerowallet.io
 [Exodus]: https://www.exodus.io/

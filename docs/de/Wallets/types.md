@@ -28,7 +28,7 @@ Neben diesen Vorteilen bringt der automatische Betrieb eines Knotens auch einige
  
 #### ** Light Wallet **
 
-Beispiel: Yoroi, ADALite
+Beispiel: Eternl, Typhon, ADALite
 
 Eine Light-Wallet verwendet eine Schnittstelle, die eine Verbindung zu einem entfernten Knoten für den Betrieb herstellt - und Sie somit von der Verantwortung entbindet, einen vollständigen Blockchain-Knoten zu betreiben. Diese können als Browser-Plugins/Erweiterungen, Websites oder mobile Apps verfügbar sein. Vorteile der Verwendung von Light-Wallets:
 - Es ist nicht nötig, darauf zu warten, dass die gesamte Blockchain auf dem Gerät synchronisiert wird, um Transaktionen durchführen zu können, da man sich über die Wallet mit einem bereits laufenden, aktuellen Knoten verbindet.- Du behälst die Kontrolle über deine Schlüssel. Eine häufige Fehlwahrnehmung bei Light Wallets ist, dass sie unsicher sind, weil Ihre Schlüssel über das Netzwerk gesendet werden. Die meisten professionellen Light Wallets stellen sicher, dass die Schlüssel das Gerät nie verlassen und sich auch auf Ihrem Gerät immer in verschlüsseltem Zustand befinden. Bis zu diesem Punkt sollte dies nicht wirklich ein Unterscheidungsmerkmal für dich sein, um zwischen einer Full Node Wallet und Light Wallet zu unterscheiden, sie sind_beide so sicher wie dein Gerät._

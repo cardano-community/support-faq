@@ -26,7 +26,7 @@ Outre ces avantages, lancer un nœud implique automatiquement quelques responsab
 
 #### ** "Light wallet" ou Portefeuille léger**
 
-Exemple: Yoroi, ADALite
+Exemple: Eternl, Typhon, ADALite
 
 Un portefeuille léger utilise une interface qui se connecte à un nœud distant pour les opérations - vous libérant ainsi de la responsabilité de lancer vous-même un nœud complet de la blockchain. Ils peuvent être disponibles sous forme de plugins/extensions de navigateur, de sites web ou d'applications mobiles. Avantages de l'utilisation d'un portefeuille léger :
 - Vous n'avez pas besoin d'attendre que toute la blockchain soit synchronisée sur votre appareil pour commencer à effectuer des opérations, car vous vous connectez à un nœud déjà à jour via votre portefeuille.

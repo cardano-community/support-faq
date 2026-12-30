@@ -26,7 +26,7 @@ A software wallet is a digital wallet interface where the cryptographic keys (en
     
 === "Light wallet"
 
-    Example: Yoroi, Eternl, Typhon, ADALite
+    Example: Eternl, Typhon, ADALite
     
     A light wallet uses an interface that connects to a remote node for operations - thus, relieving you of the responsibility to operate a full blockchain node. They may be available as browser plugins/extensions, websites or mobile apps. Advantages of using light wallet:
     
