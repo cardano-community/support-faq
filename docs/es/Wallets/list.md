@@ -3,10 +3,6 @@ La siguiente lista enumera las billeteras más populares que son compatibles con
 
 Note que en caso de problemas, usualmente solo las consultas pertenecientes a las billeteras oficiales pueden ser respondidas en los grupos de Cardano en Telegram y el Foro. Puede que necesite consultar con el equipo de soporte de cierta billetera para las billeteras creadas por terceros.
 
-!!! Warning "Yoroi / SecondFi va a cerrar"
-
-    Yoroi pasó a llamarse SecondFi en 2026 y la billetera va a cerrar. Si todavía tiene fondos en ella, siga la [guía oficial de migración](https://kb.secondfi.io/en/article/secondfiyoroi-wallet-migration-faq-1nws9lo/) (en inglés) antes de que cierre. Nunca comparta su frase de recuperación con nadie que le ofrezca ayuda.
-
 !!! Note ""
 
     Es importante saber si las llaves de su billetera están solo bajo su propiedad, si nunca han sido transferidas por la red y son _compatibles_ con otras billeteras en la cadena.

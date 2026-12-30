@@ -3,10 +3,6 @@ Im Folgenden findet du eine Liste der bekannten Wallets, die Cardano unterstütz
 
 Beachte, dass bei Problemen in der Regel nur Fragen zu offiziellen Wallets in Cardano-Gruppen über Telegram/Forum beantwortet werden können. Für Wallets von Drittanbietern musst du dich eventuell an die jeweiligen Support-Teams wenden.
 
-!!! Warning "Yoroi / SecondFi wird eingestellt"
-
-    Yoroi wurde 2026 in SecondFi umbenannt, und die Wallet wird eingestellt. Falls du dort noch Guthaben hast, folge der [offiziellen Anleitung zum Umzug](https://kb.secondfi.io/en/article/secondfiyoroi-wallet-migration-faq-1nws9lo/) (auf Englisch), bevor sie abgeschaltet wird. Gib deine Wiederherstellungsphrase niemals an jemanden weiter, der dir Hilfe anbietet.
-
 !!! Note ""
 
     Es ist wichtig, dass du weißt, ob deine Wallet-Schlüssel dir gehören (und nicht ohne dein Wissen weitergegeben werden), und dass die verwendeten Schlüssel in offiziellen Wallets wiederhergestellt werden können
